@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sastika Mobiles - சிவகாசி</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #f9f9f9, #fffbe6);
+      color: #333;
+    }
+    header {
+      background: #800080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    nav {
+      background: #ffd700;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-weight: bold;
+    }
+    nav a {
+      color: #000;
+      text-decoration: none;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    .banner img {
+      
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin-bottom: 30px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+    .products img {
+      
+      object-fit: contain;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fff;
+      padding: 10px;
+    }
+    .service img {
+      width: 100%;
+      margin-top: 30px;
+      border-radius: 12px;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .img1{
+      height:100%;
+    }
+
+    @media (max-width: 768px) {
+  header {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .banner {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px !important;
+  }
+
+  .img1 {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .products {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px !important;
+  }
+
+  .products img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .products img[alt="Brands"],
+  .products img[alt="Accessories"],
+  .products img[alt="Hot Deal"] {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  section {
+    padding: 20px 10px;
+  }
+
+  h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .service img {
+    border-radius: 8px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>SASTIKA MOBILES - சித்துராஜபுரம், சிவகாசி</header>
+  <nav>
+    <a href="#home">முகப்பு</a>
+    <a href="#offers">சலுகைகள்</a>
+    <a href="#products">தொலைபேசிகள்</a>
+    <a href="#services">சேவைகள்</a>
+    <a href="#contact">தொடர்பு கொள்ள</a>
+  </nav>
+
+  <section id="home">
+    <div class="banner" style="display: flex; gap: 5rem; padding-top: 20px;">
+      <img src="images/offer banner.jpeg" alt="Offer Banner" class="img1" width="600px">
+      <img src="images/operning offer.jpeg" alt="Opening Offer" class="img1" width="300px" height="800px">
+    </div>
+  </section>
+
+  <section id="offers">
+    <h2>🔥 சிறப்பு சலுகைகள் 🔥</h2>
+    <div class="products" style="gap: 6rem;">
+      <img src="images/offer1.jpeg" alt="Mobile 1" width="280px" height="300px">
+      <img src="images/offer2.jpeg" alt="Mobile 2" width="280px" height="300px">
+      <img src="images/offer3.jpeg" alt="Mobile 3" width="280px" height="300px">
+      <img src="images/offer4.jpeg" alt="Mobile 4" width="280px" height="300px">
+      <img src="images/offer5.jpeg" alt="Mobile 5" width="280px" height="300px">
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>📱 கிடைக்கும் மாடல்கள்</h2>
+    <div class="products" style="gap: 15rem;">
+      <img src="images/brands.jpeg" alt="Brands" width="500px" height="500px">
+      <img src="images/accessories.jpeg" alt="Accessories"width="500px" height="500px">
+      <img src="images/hot deal.jpeg" alt="Hot Deal" width="500px" height="500px">
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>🛠️ செல்போன் சர்வீஸ்</h2>
+    <div class="service">
+      <img src="images/servise image.jpeg" alt="Service Image">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>📞 தொடர்புக்கு</h2>
+    <p>முகவரி: சித்துராஜபுரம், சிவகாசி</p>
+    <p>தொலைபேசி: <a href="tel:9566778865">9566778865</a>, <a href="tel:9543434344">9543434344</a></p>
+    <p>0% EMI - Bajaj / TVS Credit / HDFC Bank</p>
+  </section>
+
+  <footer>
+    © 2025 Sastika Mobiles | Designed for Promotions
+  </footer>
+</body>
+</html>
+/
